@@ -10,7 +10,7 @@ The [NodeJS Server Design](#nodeJS-server-design) and [React Client Design](#rea
 
 ## Functional Requirements
 
-The ReactContactLite application allows the user to:
+ReactContactLite is a rudimentary contact management system supporting job search activities.
 
 - define Company: an organization advertising directly for developers, or an employment agency or consulting firm
 - Person: a contact at a Company
