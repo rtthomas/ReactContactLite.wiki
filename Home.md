@@ -1,4 +1,12 @@
 # ReactContactLite
+_**Under construction !**_
+
+## Document Organization
+[Functional Requirements](#functional-requirements) describes the purpose and features of the application.
+ 
+[Architecture Overview](#architecture-overview) provides an overview of the software stack and the AWS execution environment.
+  
+The [NodeJS Server Design](#nodeJS-server-design) and [React Client Design](#react-client-design) sections 
 
 ## Functional Requirements
 
@@ -9,3 +17,11 @@ The ReactContactLite application allows the user to:
 - Position: postings by a Company for a job
 - Contact: A phone conversation or email with a Person concerning a Position
 - Appointment: a time and date for meeting a Person from a Company
+
+## Architecture Overview
+
+## NodeJS Server Design
+
+## React Client Design
+
+
